@@ -15,7 +15,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AppProvider>
           <div style={{ display: 'flex', minHeight: '100vh' }}>
             <Sidebar />
-            <main style={{ flex: 1, marginLeft: '220px', minHeight: '100vh' }}>
+            <main style={{ flex: 1, marginLeft: '224px', minHeight: '100vh', overflowX: 'hidden' }}>
               {children}
             </main>
           </div>
